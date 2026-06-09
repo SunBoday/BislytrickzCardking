@@ -8,7 +8,7 @@
 		<true/>
 	</dict>
 	<key>NSUserTrackingUsageDescription</key>
-	<string>We need your permission to track for better ad experience</string>
+	<string>We use tracking permission to help improve your ad experience and keep content more relevant to you</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>We need access to save images to your photo library</string>
 	<key>NSAdvertisingAttributionReportEndpoint</key>
