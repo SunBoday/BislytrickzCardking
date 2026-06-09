@@ -1,0 +1,653 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2A53A240FC564FBBB57450C0 /* Pods_BislytrickzCardking.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A7D5D8453573439A8161406E /* Pods_BislytrickzCardking.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F86B7F252FD7A39A00129B4B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F86B7F062FD7A39800129B4B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F86B7F0D2FD7A39800129B4B;
+			remoteInfo = BislytrickzCardking;
+		};
+		F86B7F2F2FD7A39A00129B4B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F86B7F062FD7A39800129B4B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F86B7F0D2FD7A39800129B4B;
+			remoteInfo = BislytrickzCardking;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2C32198700A31DEC400F1F09 /* Pods-BislytrickzCardking.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BislytrickzCardking.release.xcconfig"; path = "Target Support Files/Pods-BislytrickzCardking/Pods-BislytrickzCardking.release.xcconfig"; sourceTree = "<group>"; };
+		A7D5D8453573439A8161406E /* Pods_BislytrickzCardking.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BislytrickzCardking.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BD64B407747DC1DB09B1C87E /* Pods-BislytrickzCardking.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BislytrickzCardking.debug.xcconfig"; path = "Target Support Files/Pods-BislytrickzCardking/Pods-BislytrickzCardking.debug.xcconfig"; sourceTree = "<group>"; };
+		F86B7F0E2FD7A39800129B4B /* BislytrickzCardking.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BislytrickzCardking.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F86B7F242FD7A39A00129B4B /* BislytrickzCardkingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BislytrickzCardkingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F86B7F2E2FD7A39A00129B4B /* BislytrickzCardkingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BislytrickzCardkingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F86B7F362FD7A39A00129B4B /* Exceptions for "BislytrickzCardking" folder in "BislytrickzCardking" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F86B7F0D2FD7A39800129B4B /* BislytrickzCardking */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F86B7F102FD7A39800129B4B /* BislytrickzCardking */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F86B7F362FD7A39A00129B4B /* Exceptions for "BislytrickzCardking" folder in "BislytrickzCardking" target */,
+			);
+			path = BislytrickzCardking;
+			sourceTree = "<group>";
+		};
+		F86B7F272FD7A39A00129B4B /* BislytrickzCardkingTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BislytrickzCardkingTests;
+			sourceTree = "<group>";
+		};
+		F86B7F312FD7A39A00129B4B /* BislytrickzCardkingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BislytrickzCardkingUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F86B7F0B2FD7A39800129B4B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A53A240FC564FBBB57450C0 /* Pods_BislytrickzCardking.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F86B7F212FD7A39A00129B4B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F86B7F2B2FD7A39A00129B4B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0DB03DC870DED68469A4059F /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				BD64B407747DC1DB09B1C87E /* Pods-BislytrickzCardking.debug.xcconfig */,
+				2C32198700A31DEC400F1F09 /* Pods-BislytrickzCardking.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F86B7F052FD7A39800129B4B = {
+			isa = PBXGroup;
+			children = (
+				F86B7F102FD7A39800129B4B /* BislytrickzCardking */,
+				F86B7F272FD7A39A00129B4B /* BislytrickzCardkingTests */,
+				F86B7F312FD7A39A00129B4B /* BislytrickzCardkingUITests */,
+				F86B7F0F2FD7A39800129B4B /* Products */,
+				0DB03DC870DED68469A4059F /* Pods */,
+				FDCBCF7A1E3F78613661240E /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F86B7F0F2FD7A39800129B4B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F86B7F0E2FD7A39800129B4B /* BislytrickzCardking.app */,
+				F86B7F242FD7A39A00129B4B /* BislytrickzCardkingTests.xctest */,
+				F86B7F2E2FD7A39A00129B4B /* BislytrickzCardkingUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FDCBCF7A1E3F78613661240E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A7D5D8453573439A8161406E /* Pods_BislytrickzCardking.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F86B7F0D2FD7A39800129B4B /* BislytrickzCardking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F86B7F372FD7A39A00129B4B /* Build configuration list for PBXNativeTarget "BislytrickzCardking" */;
+			buildPhases = (
+				07348F2D26E1204D4E059274 /* [CP] Check Pods Manifest.lock */,
+				F86B7F0A2FD7A39800129B4B /* Sources */,
+				F86B7F0B2FD7A39800129B4B /* Frameworks */,
+				F86B7F0C2FD7A39800129B4B /* Resources */,
+				96040529C0761B1C5E85286E /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F86B7F102FD7A39800129B4B /* BislytrickzCardking */,
+			);
+			name = BislytrickzCardking;
+			productName = BislytrickzCardking;
+			productReference = F86B7F0E2FD7A39800129B4B /* BislytrickzCardking.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F86B7F232FD7A39A00129B4B /* BislytrickzCardkingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F86B7F3C2FD7A39A00129B4B /* Build configuration list for PBXNativeTarget "BislytrickzCardkingTests" */;
+			buildPhases = (
+				F86B7F202FD7A39A00129B4B /* Sources */,
+				F86B7F212FD7A39A00129B4B /* Frameworks */,
+				F86B7F222FD7A39A00129B4B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F86B7F262FD7A39A00129B4B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F86B7F272FD7A39A00129B4B /* BislytrickzCardkingTests */,
+			);
+			name = BislytrickzCardkingTests;
+			productName = BislytrickzCardkingTests;
+			productReference = F86B7F242FD7A39A00129B4B /* BislytrickzCardkingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F86B7F2D2FD7A39A00129B4B /* BislytrickzCardkingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F86B7F3F2FD7A39A00129B4B /* Build configuration list for PBXNativeTarget "BislytrickzCardkingUITests" */;
+			buildPhases = (
+				F86B7F2A2FD7A39A00129B4B /* Sources */,
+				F86B7F2B2FD7A39A00129B4B /* Frameworks */,
+				F86B7F2C2FD7A39A00129B4B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F86B7F302FD7A39A00129B4B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				F86B7F312FD7A39A00129B4B /* BislytrickzCardkingUITests */,
+			);
+			name = BislytrickzCardkingUITests;
+			productName = BislytrickzCardkingUITests;
+			productReference = F86B7F2E2FD7A39A00129B4B /* BislytrickzCardkingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F86B7F062FD7A39800129B4B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F86B7F0D2FD7A39800129B4B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					F86B7F232FD7A39A00129B4B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F86B7F0D2FD7A39800129B4B;
+					};
+					F86B7F2D2FD7A39A00129B4B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = F86B7F0D2FD7A39800129B4B;
+					};
+				};
+			};
+			buildConfigurationList = F86B7F092FD7A39800129B4B /* Build configuration list for PBXProject "BislytrickzCardking" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F86B7F052FD7A39800129B4B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F86B7F0F2FD7A39800129B4B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F86B7F0D2FD7A39800129B4B /* BislytrickzCardking */,
+				F86B7F232FD7A39A00129B4B /* BislytrickzCardkingTests */,
+				F86B7F2D2FD7A39A00129B4B /* BislytrickzCardkingUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F86B7F0C2FD7A39800129B4B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F86B7F222FD7A39A00129B4B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F86B7F2C2FD7A39A00129B4B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		07348F2D26E1204D4E059274 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BislytrickzCardking-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		96040529C0761B1C5E85286E /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BislytrickzCardking/Pods-BislytrickzCardking-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BislytrickzCardking/Pods-BislytrickzCardking-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BislytrickzCardking/Pods-BislytrickzCardking-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F86B7F0A2FD7A39800129B4B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F86B7F202FD7A39A00129B4B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F86B7F2A2FD7A39A00129B4B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F86B7F262FD7A39A00129B4B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F86B7F0D2FD7A39800129B4B /* BislytrickzCardking */;
+			targetProxy = F86B7F252FD7A39A00129B4B /* PBXContainerItemProxy */;
+		};
+		F86B7F302FD7A39A00129B4B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F86B7F0D2FD7A39800129B4B /* BislytrickzCardking */;
+			targetProxy = F86B7F2F2FD7A39A00129B4B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F86B7F382FD7A39A00129B4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BD64B407747DC1DB09B1C87E /* Pods-BislytrickzCardking.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BislytrickzCardking/BislytrickzCardking.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BislytrickzCardking/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bislytrickz Cardking";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.game.BislytrickzCardking;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "BislytrickzCardking/BislytrickzCardking-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F86B7F392FD7A39A00129B4B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2C32198700A31DEC400F1F09 /* Pods-BislytrickzCardking.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BislytrickzCardking/BislytrickzCardking.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BislytrickzCardking/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Bislytrickz Cardking";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.game.BislytrickzCardking;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "BislytrickzCardking/BislytrickzCardking-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F86B7F3A2FD7A39A00129B4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F86B7F3B2FD7A39A00129B4B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F86B7F3D2FD7A39A00129B4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.BislytrickzCardkingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BislytrickzCardking.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BislytrickzCardking";
+			};
+			name = Debug;
+		};
+		F86B7F3E2FD7A39A00129B4B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.BislytrickzCardkingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BislytrickzCardking.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BislytrickzCardking";
+			};
+			name = Release;
+		};
+		F86B7F402FD7A39A00129B4B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.BislytrickzCardkingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BislytrickzCardking;
+			};
+			name = Debug;
+		};
+		F86B7F412FD7A39A00129B4B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.app.BislytrickzCardkingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BislytrickzCardking;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F86B7F092FD7A39800129B4B /* Build configuration list for PBXProject "BislytrickzCardking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F86B7F3A2FD7A39A00129B4B /* Debug */,
+				F86B7F3B2FD7A39A00129B4B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F86B7F372FD7A39A00129B4B /* Build configuration list for PBXNativeTarget "BislytrickzCardking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F86B7F382FD7A39A00129B4B /* Debug */,
+				F86B7F392FD7A39A00129B4B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F86B7F3C2FD7A39A00129B4B /* Build configuration list for PBXNativeTarget "BislytrickzCardkingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F86B7F3D2FD7A39A00129B4B /* Debug */,
+				F86B7F3E2FD7A39A00129B4B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F86B7F3F2FD7A39A00129B4B /* Build configuration list for PBXNativeTarget "BislytrickzCardkingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F86B7F402FD7A39A00129B4B /* Debug */,
+				F86B7F412FD7A39A00129B4B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F86B7F062FD7A39800129B4B /* Project object */;
+}
